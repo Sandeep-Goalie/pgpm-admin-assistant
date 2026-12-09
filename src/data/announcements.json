@@ -1,0 +1,82 @@
+[
+  {
+    "id": "u1",
+    "title": "Tomorrow’s room update",
+    "body": "Check the timetable for the latest room and session details.",
+    "source": "Portal",
+    "postedAt": "2026-12-10T08:00:00+05:30",
+    "read": false
+  },
+  {
+    "id": "u2",
+    "title": "December timetable is ready",
+    "body": "Synthetic announcement for this demonstration. Open the directory to find the relevant channel.",
+    "source": "Course email",
+    "postedAt": "2026-12-09T08:00:00+05:30",
+    "read": false
+  },
+  {
+    "id": "u3",
+    "title": "Operations case materials",
+    "body": "Check the timetable for the latest room and session details.",
+    "source": "WiseNet",
+    "postedAt": "2026-12-07T08:00:00+05:30",
+    "read": false
+  },
+  {
+    "id": "u4",
+    "title": "Leave evidence reminder",
+    "body": "Synthetic announcement for this demonstration. Open the directory to find the relevant channel.",
+    "source": "Programme Office",
+    "postedAt": "2026-12-09T08:00:00+05:30",
+    "read": false
+  },
+  {
+    "id": "u5",
+    "title": "Programme Office consultation hours",
+    "body": "Check the timetable for the latest room and session details.",
+    "source": "Portal",
+    "postedAt": "2026-12-06T08:00:00+05:30",
+    "read": true
+  },
+  {
+    "id": "u6",
+    "title": "Marketing slides available",
+    "body": "Synthetic announcement for this demonstration. Open the directory to find the relevant channel.",
+    "source": "Course email",
+    "postedAt": "2026-12-09T08:00:00+05:30",
+    "read": true
+  },
+  {
+    "id": "u7",
+    "title": "Attendance review window",
+    "body": "Check the timetable for the latest room and session details.",
+    "source": "WiseNet",
+    "postedAt": "2026-12-07T08:00:00+05:30",
+    "read": true
+  },
+  {
+    "id": "u8",
+    "title": "Analytics practice workbook",
+    "body": "Synthetic announcement for this demonstration. Open the directory to find the relevant channel.",
+    "source": "Programme Office",
+    "postedAt": "2026-12-07T08:00:00+05:30",
+    "read": true
+  },
+  {
+    "id": "u9",
+    "title": "Next week’s schedule",
+    "body": "Check the timetable for the latest room and session details.",
+    "source": "Portal",
+    "postedAt": "2026-12-09T08:00:00+05:30",
+    "read": true
+  },
+  {
+    "id": "u10",
+    "title": "Term resource directory",
+    "body": "Synthetic announcement for this demonstration. Open the directory to find the relevant channel.",
+    "source": "Course email",
+    "postedAt": "2026-12-09T08:00:00+05:30",
+    "read": true
+  }
+]

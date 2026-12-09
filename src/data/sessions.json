@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "c1-s1",
+    "courseId": "c1",
+    "number": 1,
+    "date": "2026-10-01",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s2",
+    "courseId": "c1",
+    "number": 2,
+    "date": "2026-10-08",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s3",
+    "courseId": "c1",
+    "number": 3,
+    "date": "2026-10-15",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s4",
+    "courseId": "c1",
+    "number": 4,
+    "date": "2026-10-22",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s5",
+    "courseId": "c1",
+    "number": 5,
+    "date": "2026-10-29",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s6",
+    "courseId": "c1",
+    "number": 6,
+    "date": "2026-11-02",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s7",
+    "courseId": "c1",
+    "number": 7,
+    "date": "2026-11-03",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s8",
+    "courseId": "c1",
+    "number": 8,
+    "date": "2026-11-09",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s9",
+    "courseId": "c1",
+    "number": 9,
+    "date": "2026-11-10",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s10",
+    "courseId": "c1",
+    "number": 10,
+    "date": "2026-11-16",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s11",
+    "courseId": "c1",
+    "number": 11,
+    "date": "2026-11-17",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s12",
+    "courseId": "c1",
+    "number": 12,
+    "date": "2026-11-23",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s13",
+    "courseId": "c1",
+    "number": 13,
+    "date": "2026-11-24",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s14",
+    "courseId": "c1",
+    "number": 14,
+    "date": "2026-11-27",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s15",
+    "courseId": "c1",
+    "number": 15,
+    "date": "2026-11-30",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s16",
+    "courseId": "c1",
+    "number": 16,
+    "date": "2026-12-01",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s17",
+    "courseId": "c1",
+    "number": 17,
+    "date": "2026-12-07",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s18",
+    "courseId": "c1",
+    "number": 18,
+    "date": "2026-12-08",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c1-s19",
+    "courseId": "c1",
+    "number": 19,
+    "date": "2026-12-11",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c1-s20",
+    "courseId": "c1",
+    "number": 20,
+    "date": "2026-12-14",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-1 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c2-s1",
+    "courseId": "c2",
+    "number": 1,
+    "date": "2026-10-01",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s2",
+    "courseId": "c2",
+    "number": 2,
+    "date": "2026-10-08",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s3",
+    "courseId": "c2",
+    "number": 3,
+    "date": "2026-10-15",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s4",
+    "courseId": "c2",
+    "number": 4,
+    "date": "2026-10-22",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s5",
+    "courseId": "c2",
+    "number": 5,
+    "date": "2026-10-29",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s6",
+    "courseId": "c2",
+    "number": 6,
+    "date": "2026-11-02",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s7",
+    "courseId": "c2",
+    "number": 7,
+    "date": "2026-11-03",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s8",
+    "courseId": "c2",
+    "number": 8,
+    "date": "2026-11-09",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s9",
+    "courseId": "c2",
+    "number": 9,
+    "date": "2026-11-10",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s10",
+    "courseId": "c2",
+    "number": 10,
+    "date": "2026-11-16",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s11",
+    "courseId": "c2",
+    "number": 11,
+    "date": "2026-11-17",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s12",
+    "courseId": "c2",
+    "number": 12,
+    "date": "2026-11-23",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s13",
+    "courseId": "c2",
+    "number": 13,
+    "date": "2026-11-24",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s14",
+    "courseId": "c2",
+    "number": 14,
+    "date": "2026-11-27",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s15",
+    "courseId": "c2",
+    "number": 15,
+    "date": "2026-11-30",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s16",
+    "courseId": "c2",
+    "number": 16,
+    "date": "2026-12-01",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s17",
+    "courseId": "c2",
+    "number": 17,
+    "date": "2026-12-07",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s18",
+    "courseId": "c2",
+    "number": 18,
+    "date": "2026-12-08",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c2-s19",
+    "courseId": "c2",
+    "number": 19,
+    "date": "2026-12-11",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c2-s20",
+    "courseId": "c2",
+    "number": 20,
+    "date": "2026-12-14",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-2 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c3-s1",
+    "courseId": "c3",
+    "number": 1,
+    "date": "2026-10-01",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s2",
+    "courseId": "c3",
+    "number": 2,
+    "date": "2026-10-08",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s3",
+    "courseId": "c3",
+    "number": 3,
+    "date": "2026-10-15",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s4",
+    "courseId": "c3",
+    "number": 4,
+    "date": "2026-10-22",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s5",
+    "courseId": "c3",
+    "number": 5,
+    "date": "2026-10-29",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s6",
+    "courseId": "c3",
+    "number": 6,
+    "date": "2026-11-02",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s7",
+    "courseId": "c3",
+    "number": 7,
+    "date": "2026-11-03",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s8",
+    "courseId": "c3",
+    "number": 8,
+    "date": "2026-11-09",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s9",
+    "courseId": "c3",
+    "number": 9,
+    "date": "2026-11-10",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s10",
+    "courseId": "c3",
+    "number": 10,
+    "date": "2026-11-16",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s11",
+    "courseId": "c3",
+    "number": 11,
+    "date": "2026-11-17",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s12",
+    "courseId": "c3",
+    "number": 12,
+    "date": "2026-11-23",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s13",
+    "courseId": "c3",
+    "number": 13,
+    "date": "2026-11-24",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s14",
+    "courseId": "c3",
+    "number": 14,
+    "date": "2026-11-27",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s15",
+    "courseId": "c3",
+    "number": 15,
+    "date": "2026-11-30",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s16",
+    "courseId": "c3",
+    "number": 16,
+    "date": "2026-12-01",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c3-s17",
+    "courseId": "c3",
+    "number": 17,
+    "date": "2026-12-11",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c3-s18",
+    "courseId": "c3",
+    "number": 18,
+    "date": "2026-12-15",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c3-s19",
+    "courseId": "c3",
+    "number": 19,
+    "date": "2026-12-16",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c3-s20",
+    "courseId": "c3",
+    "number": 20,
+    "date": "2027-01-12",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-3 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c4-s1",
+    "courseId": "c4",
+    "number": 1,
+    "date": "2026-10-02",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s2",
+    "courseId": "c4",
+    "number": 2,
+    "date": "2026-10-09",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s3",
+    "courseId": "c4",
+    "number": 3,
+    "date": "2026-10-16",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s4",
+    "courseId": "c4",
+    "number": 4,
+    "date": "2026-10-23",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s5",
+    "courseId": "c4",
+    "number": 5,
+    "date": "2026-10-30",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s6",
+    "courseId": "c4",
+    "number": 6,
+    "date": "2026-11-04",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s7",
+    "courseId": "c4",
+    "number": 7,
+    "date": "2026-11-05",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s8",
+    "courseId": "c4",
+    "number": 8,
+    "date": "2026-11-11",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s9",
+    "courseId": "c4",
+    "number": 9,
+    "date": "2026-11-12",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s10",
+    "courseId": "c4",
+    "number": 10,
+    "date": "2026-11-18",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s11",
+    "courseId": "c4",
+    "number": 11,
+    "date": "2026-11-19",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s12",
+    "courseId": "c4",
+    "number": 12,
+    "date": "2026-11-25",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s13",
+    "courseId": "c4",
+    "number": 13,
+    "date": "2026-11-26",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s14",
+    "courseId": "c4",
+    "number": 14,
+    "date": "2026-12-02",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s15",
+    "courseId": "c4",
+    "number": 15,
+    "date": "2026-12-03",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s16",
+    "courseId": "c4",
+    "number": 16,
+    "date": "2026-12-04",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s17",
+    "courseId": "c4",
+    "number": 17,
+    "date": "2026-12-09",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s18",
+    "courseId": "c4",
+    "number": 18,
+    "date": "2026-12-10",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c4-s19",
+    "courseId": "c4",
+    "number": 19,
+    "date": "2026-12-15",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c4-s20",
+    "courseId": "c4",
+    "number": 20,
+    "date": "2027-01-13",
+    "start": "09:00",
+    "end": "10:30",
+    "room": "CR-4 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c5-s1",
+    "courseId": "c5",
+    "number": 1,
+    "date": "2026-10-02",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s2",
+    "courseId": "c5",
+    "number": 2,
+    "date": "2026-10-09",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s3",
+    "courseId": "c5",
+    "number": 3,
+    "date": "2026-10-16",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s4",
+    "courseId": "c5",
+    "number": 4,
+    "date": "2026-10-23",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s5",
+    "courseId": "c5",
+    "number": 5,
+    "date": "2026-10-30",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s6",
+    "courseId": "c5",
+    "number": 6,
+    "date": "2026-11-04",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s7",
+    "courseId": "c5",
+    "number": 7,
+    "date": "2026-11-05",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s8",
+    "courseId": "c5",
+    "number": 8,
+    "date": "2026-11-11",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s9",
+    "courseId": "c5",
+    "number": 9,
+    "date": "2026-11-12",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s10",
+    "courseId": "c5",
+    "number": 10,
+    "date": "2026-11-18",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s11",
+    "courseId": "c5",
+    "number": 11,
+    "date": "2026-11-19",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s12",
+    "courseId": "c5",
+    "number": 12,
+    "date": "2026-11-25",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s13",
+    "courseId": "c5",
+    "number": 13,
+    "date": "2026-11-26",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s14",
+    "courseId": "c5",
+    "number": 14,
+    "date": "2026-12-02",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s15",
+    "courseId": "c5",
+    "number": 15,
+    "date": "2026-12-03",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s16",
+    "courseId": "c5",
+    "number": 16,
+    "date": "2026-12-04",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s17",
+    "courseId": "c5",
+    "number": 17,
+    "date": "2026-12-09",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s18",
+    "courseId": "c5",
+    "number": 18,
+    "date": "2026-12-10",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c5-s19",
+    "courseId": "c5",
+    "number": 19,
+    "date": "2026-12-15",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c5-s20",
+    "courseId": "c5",
+    "number": 20,
+    "date": "2027-01-13",
+    "start": "11:00",
+    "end": "12:30",
+    "room": "CR-5 (demo)",
+    "held": "class-not-conducted"
+  },
+  {
+    "id": "c6-s1",
+    "courseId": "c6",
+    "number": 1,
+    "date": "2026-10-02",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s2",
+    "courseId": "c6",
+    "number": 2,
+    "date": "2026-10-09",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s3",
+    "courseId": "c6",
+    "number": 3,
+    "date": "2026-10-16",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s4",
+    "courseId": "c6",
+    "number": 4,
+    "date": "2026-10-23",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s5",
+    "courseId": "c6",
+    "number": 5,
+    "date": "2026-10-30",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s6",
+    "courseId": "c6",
+    "number": 6,
+    "date": "2026-11-04",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s7",
+    "courseId": "c6",
+    "number": 7,
+    "date": "2026-11-05",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s8",
+    "courseId": "c6",
+    "number": 8,
+    "date": "2026-11-11",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s9",
+    "courseId": "c6",
+    "number": 9,
+    "date": "2026-11-12",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s10",
+    "courseId": "c6",
+    "number": 10,
+    "date": "2026-11-18",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s11",
+    "courseId": "c6",
+    "number": 11,
+    "date": "2026-11-19",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s12",
+    "courseId": "c6",
+    "number": 12,
+    "date": "2026-11-25",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s13",
+    "courseId": "c6",
+    "number": 13,
+    "date": "2026-11-26",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s14",
+    "courseId": "c6",
+    "number": 14,
+    "date": "2026-12-02",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s15",
+    "courseId": "c6",
+    "number": 15,
+    "date": "2026-12-03",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s16",
+    "courseId": "c6",
+    "number": 16,
+    "date": "2026-12-04",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s17",
+    "courseId": "c6",
+    "number": 17,
+    "date": "2026-12-09",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s18",
+    "courseId": "c6",
+    "number": 18,
+    "date": "2026-12-10",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "held"
+  },
+  {
+    "id": "c6-s19",
+    "courseId": "c6",
+    "number": 19,
+    "date": "2026-12-15",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "scheduled"
+  },
+  {
+    "id": "c6-s20",
+    "courseId": "c6",
+    "number": 20,
+    "date": "2027-01-13",
+    "start": "14:00",
+    "end": "15:30",
+    "room": "CR-6 (demo)",
+    "held": "scheduled"
+  }
+]

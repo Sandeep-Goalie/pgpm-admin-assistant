@@ -1,0 +1,17 @@
+# Build notes: PGPM Admin Assistant
+
+**9 Dec 2026. Group B-5, PGPM Batch 22. Synthetic student concept, not an official institutional system.**
+
+Built: React 18, TypeScript, Vite, Tailwind, HashRouter, Fuse.js and date-fns. All 15 requested routes work locally. Desktop uses a navigation rail and two-column My Day; mobile has bottom navigation, a Now / Next session and stacked attendance. Includes three personas, six courses, reproducible seeded JSON, freshness/completeness, configurable example attendance rules, period filters, session details, query preview/copy/download/demo status, leave drafts, local search, 14 source articles, directory, updates, settings, About and Before vs after. Helper is optional, local and source-based, with no LLM or service calls.
+
+Validation: production TypeScript/Vite build passes. Vitest: 12 tests pass, including attendance arithmetic and guardrails. The helper test set returns the expected source for 20/20 in-scope questions and correct handoff for 10/10 unsupported questions. Playwright: 20 desktop/mobile tests pass, including no external runtime requests or write-back, query persistence, pilot CSV, keyboard session dismissal, continuous search and overflow at 360, 390 and 412 pixels. Lighthouse mobile production-build scores: Performance 100, Accessibility 100, Best Practices 100. These are engineering checks on a local build, not pilot or real-world impact results. They do not establish full WCAG conformance.
+
+Report assets: 16 PNG screenshots in `screenshots/`, captured at 1440×900 or 390×844 with the demo banner; full-page captures retain long content. A WebM recording demonstrates the gap-to-query flow. Caption: “Prototype screen (synthetic demo data)”. Lighthouse HTML and JSON are in `audits/`.
+
+Pilot instruments: six facilitator-confirmed tasks, local time on task, ten SUS items, two repeat ease ratings, biggest-problem question and CSV export. No personal details, external transmission or measured improvement claims. Participant codes are validated as P01-style codes. Completion is not automatically inferred; times include navigation and pauses. No actual pilot has been run.
+
+Simplifications: default local retrieval only; no optional LLM adapter or PWA. Future query stages have explicitly illustrative timestamps and remain unactioned. Leave requests are local drafts. File contents are never read; only the attachment filename is retained. All counting rules, leave types and service expectations are synthetic placeholders. Marked-record percentages can be incomplete when held sessions are unrecorded, so the gap is displayed separately. No staff modules are built.
+
+Portal assumptions: the report and prompt are the sources for the observed journeys. No live portal was visited during this build. Salesforce platform identity and current leave types were not independently verified. The prototype is an independent visual concept and does not copy portal branding. Programme Office ownership, approved policy content and actual service expectations must be validated before a real pilot.
+
+Deployment: the GitHub Pages workflow and static `dist/` are ready. The user selected **Sandeep-Goalie** as the repository owner. Public publication is pending authentication to that account; the host CLI currently authenticates only the personal account. No live URL is claimed yet. An alternative private Sites project was reserved but remains unpublished; automatic review rejected making that separate Site public, so delivery continues through the selected GitHub destination.

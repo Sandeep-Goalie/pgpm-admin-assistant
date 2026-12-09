@@ -1,0 +1,32 @@
+[
+  {
+    "need": "Course materials and Marketing slides",
+    "whereItLives": "WiseNet",
+    "howToGetThere": "WiseNet > PGPM (demo) > course > Materials"
+  },
+  {
+    "need": "Attendance records",
+    "whereItLives": "Student portal",
+    "howToGetThere": "Student portal > Attendance"
+  },
+  {
+    "need": "Medical leave application",
+    "whereItLives": "Student portal",
+    "howToGetThere": "Student portal > Apply for leave"
+  },
+  {
+    "need": "Timetable and rooms",
+    "whereItLives": "Student portal",
+    "howToGetThere": "Student portal > Timetable"
+  },
+  {
+    "need": "Course announcements",
+    "whereItLives": "Course email",
+    "howToGetThere": "Course email > course updates"
+  },
+  {
+    "need": "Attendance query ownership",
+    "whereItLives": "Programme Office",
+    "howToGetThere": "Approved query channel > attendance owner (demo)"
+  }
+]

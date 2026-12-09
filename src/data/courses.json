@@ -1,0 +1,56 @@
+[
+  {
+    "id": "c1",
+    "code": "FIN (demo)",
+    "title": "Corporate Finance (demo)",
+    "faculty": "Prof. A (demo)",
+    "term": "Term 3 (demo)",
+    "credits": 2,
+    "plannedSessions": 20
+  },
+  {
+    "id": "c2",
+    "code": "MKT (demo)",
+    "title": "Marketing Management (demo)",
+    "faculty": "Prof. B (demo)",
+    "term": "Term 3 (demo)",
+    "credits": 2,
+    "plannedSessions": 20
+  },
+  {
+    "id": "c3",
+    "code": "BAN (demo)",
+    "title": "Business Analytics (demo)",
+    "faculty": "Prof. C (demo)",
+    "term": "Term 3 (demo)",
+    "credits": 2,
+    "plannedSessions": 20
+  },
+  {
+    "id": "c4",
+    "code": "OPS (demo)",
+    "title": "Operations Management (demo)",
+    "faculty": "Prof. D (demo)",
+    "term": "Term 3 (demo)",
+    "credits": 2,
+    "plannedSessions": 20
+  },
+  {
+    "id": "c5",
+    "code": "OB (demo)",
+    "title": "Organisational Behaviour (demo)",
+    "faculty": "Prof. E (demo)",
+    "term": "Term 3 (demo)",
+    "credits": 2,
+    "plannedSessions": 20
+  },
+  {
+    "id": "c6",
+    "code": "STR (demo)",
+    "title": "Strategic Management (demo)",
+    "faculty": "Prof. F (demo)",
+    "term": "Term 3 (demo)",
+    "credits": 2,
+    "plannedSessions": 20
+  }
+]

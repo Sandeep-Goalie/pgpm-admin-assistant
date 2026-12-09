@@ -1,0 +1,12 @@
+{
+  "attendanceThresholdPercent": 75,
+  "warningBandPercent": 5,
+  "timezone": "Asia/Kolkata",
+  "demoToday": "2026-12-10",
+  "chatHelperEnabledByDefault": true,
+  "countedStates": [
+    "present",
+    "late",
+    "sanctioned-leave"
+  ]
+}

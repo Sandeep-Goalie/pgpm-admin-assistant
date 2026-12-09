@@ -1,0 +1,210 @@
+[
+  {
+    "id": "calculation",
+    "title": "How attendance is calculated",
+    "body": "Example rule: present, late and sanctioned leave count as attended. The denominator is held sessions with a marked record. Unmarked and cancelled sessions are excluded. A gap makes the displayed percentage incomplete. Real rules must come from approved PGPM policy.",
+    "keywords": [
+      "calculated",
+      "calculation",
+      "percent",
+      "bunk",
+      "absent",
+      "denominator",
+      "what counts"
+    ],
+    "route": "/help",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "provisional",
+    "title": "Provisional and final records",
+    "body": "Provisional records await staff review. Final records have completed the demo review process. Mixed means the course contains both. Neither label guarantees completeness.",
+    "keywords": [
+      "provisional",
+      "final",
+      "mixed",
+      "status"
+    ],
+    "route": "/help",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "query",
+    "title": "Raise an attendance query",
+    "body": "Open a course, choose a session and select Raise a query. Add your statement and requested action, then copy or download the draft. Demo submit sends nothing. Authorised staff review records.",
+    "keywords": [
+      "query",
+      "draft",
+      "correction",
+      "correct",
+      "scanner"
+    ],
+    "route": "/query/new",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "leave",
+    "title": "Apply for medical or personal leave",
+    "body": "Use Apply for leave. Example types: Medical and Personal. Provide labelled From and To dates, reason and optional local evidence. Approver: Programme Office leave reviewer (demo). Example turnaround: 2 working days. These are placeholders, not confirmed current policy.",
+    "keywords": [
+      "leave",
+      "medical",
+      "personal",
+      "apply",
+      "sick",
+      "attachment"
+    ],
+    "route": "/leave/new",
+    "sourceDoc": "PGPM Leave Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "materials",
+    "title": "Where course materials live",
+    "body": "Marketing slides and other course materials live in WiseNet (demo). Open Where things live for navigation instructions. Links are placeholders.",
+    "keywords": [
+      "marketing",
+      "slides",
+      "materials",
+      "wisenet",
+      "notes"
+    ],
+    "route": "/directory",
+    "sourceDoc": "PGPM Resource Directory (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "cancelled",
+    "title": "Class Not Conducted",
+    "body": "A Class Not Conducted session is excluded from held and recorded session counts. It is not an absence.",
+    "keywords": [
+      "cancelled",
+      "conducted",
+      "cancellation"
+    ],
+    "route": "/help",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "missing",
+    "title": "Missing or unmarked sessions",
+    "body": "Attendance Not Marked means no marked record is available. Compare held with recorded sessions. A gap needs review; the prototype does not establish its cause. Open the session to draft a query.",
+    "keywords": [
+      "missing",
+      "unmarked",
+      "gap",
+      "not marked",
+      "incomplete",
+      "sessions missing"
+    ],
+    "route": "/help",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "contact",
+    "title": "Who to contact",
+    "body": "Contact PGPM Programme Office (demo) through the approved query channel. This prototype has no staff connection. Use a structured draft for an attendance query.",
+    "keywords": [
+      "contact",
+      "owner",
+      "office",
+      "helpdesk",
+      "email"
+    ],
+    "route": "/query/new",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "response",
+    "title": "Query response expectations",
+    "body": "Example service expectation: acknowledgement within 2 working days and review within 5 working days. These are demonstration values, not an institutional commitment.",
+    "keywords": [
+      "response",
+      "turnaround",
+      "acknowledge",
+      "waiting",
+      "days"
+    ],
+    "route": "/help",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "alerts",
+    "title": "How alerts work",
+    "body": "Alerts compare recorded attendance with the configurable example threshold and warning band. They are informational, may be incomplete when records are missing and never change attendance. Check sessions, eligibility for leave or raise a query.",
+    "keywords": [
+      "alert",
+      "warning",
+      "threshold",
+      "low",
+      "risk"
+    ],
+    "route": "/help",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "privacy",
+    "title": "Your data in this prototype",
+    "body": "Only synthetic records are included. Preferences, query drafts, leave drafts and pilot responses stay in this browser. No trackers, external AI or write-back. Reset demo data clears local storage.",
+    "keywords": [
+      "privacy",
+      "data",
+      "reset",
+      "stored",
+      "delete"
+    ],
+    "route": "/about",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "timetable",
+    "title": "Find your timetable",
+    "body": "Open Timetable for day, week and month views. Select a session for its room, faculty and status. All displayed times are IST.",
+    "keywords": [
+      "timetable",
+      "room",
+      "schedule",
+      "calendar",
+      "time"
+    ],
+    "route": "/timetable",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "freshness",
+    "title": "Understand last updated",
+    "body": "Last updated is the latest recorded timestamp for the displayed course and period. An old timestamp does not establish why records lag. A missing timestamp means no records have been marked.",
+    "keywords": [
+      "updated",
+      "freshness",
+      "current",
+      "stale"
+    ],
+    "route": "/help",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  },
+  {
+    "id": "search",
+    "title": "Find anything",
+    "body": "Use Search for courses, sessions, policies, FAQs, pages and resource entries. Normal screens remain available when the helper is disabled.",
+    "keywords": [
+      "search",
+      "find",
+      "navigation"
+    ],
+    "route": "/search",
+    "sourceDoc": "PGPM Attendance Guide (demo placeholder)",
+    "lastReviewed": "2026-12-09"
+  }
+]
