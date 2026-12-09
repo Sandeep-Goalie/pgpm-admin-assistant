@@ -2,6 +2,8 @@
 
 Independent clickable student consulting prototype, Group B-5, PGPM Batch 22. **Synthetic demo data only. Not an official SPJIMR system.** No institutional system is connected.
 
+Public demo: [PGPM Admin Assistant](https://sandeep-goalie.github.io/pgpm-admin-assistant/). Source: [GitHub repository](https://github.com/Sandeep-Goalie/pgpm-admin-assistant). Deployment status: repository Actions tab.
+
 ## Run locally
 
 Requires Node.js 22 or later and npm.
