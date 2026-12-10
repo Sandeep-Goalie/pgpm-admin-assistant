@@ -79,6 +79,12 @@ export default function Attendance() {
         </Section>
         <Section title="Session-by-session records">
           <Legend />
+          <p className="review-explainer">
+            Record review status: <strong>Provisional</strong> means awaiting
+            staff review. <strong>Final</strong> means demo review is complete,
+            not a guarantee that no correction is needed. Query buttons are
+            unavailable for sessions marked Present.
+          </p>
           <div className="session-table">
             {sessions
               .filter((x) => x.courseId === course.id)
@@ -105,16 +111,39 @@ export default function Attendance() {
                       />
                       {r && (
                         <small>
-                          {r.status === "final" ? "Final" : "Provisional"}
+                          <span
+                            title={
+                              r.status === "final"
+                                ? "Demo record review is complete."
+                                : "Awaiting staff review of this record."
+                            }
+                          >
+                            {r.status === "final"
+                              ? "Final: reviewed"
+                              : "Provisional: awaiting review"}
+                          </span>
                         </small>
                       )}
                     </div>
-                    <Link
-                      className="button small"
-                      to={`/query/new?session=${x.id}`}
-                    >
-                      Raise a query
-                    </Link>
+                    {r?.state === "present" ? (
+                      <button
+                        className="button small"
+                        disabled
+                        title="This session is already marked Present."
+                      >
+                        Raise a query
+                        <span className="sr-only">
+                          : unavailable for Present records
+                        </span>
+                      </button>
+                    ) : (
+                      <Link
+                        className="button small"
+                        to={`/query/new?session=${x.id}`}
+                      >
+                        Raise a query
+                      </Link>
+                    )}
                   </article>
                 );
               })}

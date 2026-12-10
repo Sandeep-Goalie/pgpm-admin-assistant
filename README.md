@@ -4,6 +4,8 @@ Independent clickable student consulting prototype, Group B-5, PGPM Batch 22. **
 
 Public demo: [PGPM Admin Assistant](https://sandeep-goalie.github.io/pgpm-admin-assistant/). Source: [GitHub repository](https://github.com/Sandeep-Goalie/pgpm-admin-assistant). Deployment status: repository Actions tab.
 
+Mobile prototype: [Open phone interface](https://sandeep-goalie.github.io/pgpm-admin-assistant/mobile.html). This is an interactive web prototype, with a phone frame on desktop and an edge-to-edge interface on phones. It uses the same local demo data and preferences as the main app.
+
 ## Run locally
 
 Requires Node.js 22 or later and npm.
@@ -29,7 +31,7 @@ npm run audit
 
 ## What is included
 
-My Day combines all six courses with today's sessions, freshness and completeness. Course details show a full state legend and session query actions. Attendance filters recalculate the counts for the exact displayed range. Timetable supports day, week and month plus session details. Search covers screens, courses, sessions, source articles and directory entries. Queries support preview, copy, text download and a local demo reference. Leave forms save local drafts only. Updates have local read states. Settings switch personas, alerts, optional helper, light/dark theme and text size.
+My Day combines all six courses with today's sessions, freshness and completeness. Course details show a full state legend and session query actions. Attendance filters recalculate the counts for the exact displayed range. Timetable supports day, week and month plus session details. Search covers screens, courses, sessions, source articles and directory entries. Queries support preview, copy, text download and a local demo reference. Leave forms save local drafts and support a demo submission with a persistent reference and illustrative review timeline. Nothing is sent or approved. Updates have local read states. Settings switch personas, alerts, optional helper, light/dark theme and text size. The header has a persistent moon/sun theme toggle on desktop and mobile. The purple-and-orange design follows the supplied teammate screenshots. Attendance doughnut charts retain numeric counts and source context. Session query actions are disabled for records marked Present. Provisional and final review labels include explanations.
 
 The optional helper uses local retrieval and deterministic extracts, with citations and staff handoff. It has no external LLM mode. Its personal-record answers summarise synthetic records, never infer causes or decide attendance.
 
@@ -70,4 +72,4 @@ No actual attendance correction, leave submission, staff queue, identity system,
 
 Vitest covers arithmetic, missing sessions, configurable counting and threshold, date filters, source matching and handoffs. `tests/assistant-testset.json` contains 20 in-scope questions and 10 unsupported ones. A separate live-browser check observes network requests and verifies no external calls or write-back across the app screens. Source/built-string scans reject em dashes and application network clients.
 
-Playwright runs the core flows on 1440×900 and 390×844, plus overflow checks at 360, 390 and 412 pixels and text zoom. Screenshots are stored in `screenshots/`, with the demo banner visible. Caption: **Prototype screen (synthetic demo data)**. Full-page captures preserve longer forms and policy pages. Audit results are stored under `audits/` when `npm run audit` succeeds. See BUILD_NOTES.md for measured results and remaining limitations.
+Playwright also verifies theme persistence, the Present query rule, local leave submission and the separate mobile prototype. Playwright runs the core flows on 1440×900 and 390×844, plus overflow checks at 360, 390 and 412 pixels and text zoom. Screenshots are stored in `screenshots/`, with the demo banner visible. Caption: **Prototype screen (synthetic demo data)**. Full-page captures preserve longer forms and policy pages. Audit results are stored under `audits/` when `npm run audit` succeeds. See BUILD_NOTES.md for measured results and remaining limitations.

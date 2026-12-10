@@ -21,6 +21,8 @@ import {
   FolderOpen,
   Bell,
   Leaf,
+  Moon,
+  Sun,
   Info,
   Menu,
   X,
@@ -32,7 +34,7 @@ import MyDay, { UpdatesList } from "./pages/MyDay";
 import Attendance from "./pages/Attendance";
 import Timetable from "./pages/Timetable";
 import QueryForm, { QueryStatus } from "./pages/Query";
-import Leave from "./pages/Leave";
+import Leave, { LeaveStatus } from "./pages/Leave";
 import {
   Help,
   Directory,
@@ -53,7 +55,7 @@ const nav = [
   ["/updates", Bell, "Updates"],
 ] as const;
 function Shell() {
-  const { state } = useApp();
+  const { state, set } = useApp();
   const [drawer, setDrawer] = useState(false);
   const [more, setMore] = useState(false);
   const [rail, setRail] = useState(false);
@@ -185,6 +187,25 @@ function Shell() {
             />
             <kbd>↵</kbd>
           </form>
+          <button
+            className="theme-toggle icon-button"
+            aria-label={
+              state.theme === "dark"
+                ? "Switch to light theme"
+                : "Switch to dark theme"
+            }
+            aria-pressed={state.theme === "dark"}
+            title={
+              state.theme === "dark"
+                ? "Switch to light theme"
+                : "Switch to dark theme"
+            }
+            onClick={() =>
+              set({ theme: state.theme === "dark" ? "light" : "dark" })
+            }
+          >
+            {state.theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
+          </button>
           <Link
             to="/updates"
             className="icon-button notification"
@@ -207,9 +228,13 @@ function Shell() {
             <Route path="/attendance" element={<Attendance />} />
             <Route path="/attendance/:courseId" element={<Attendance />} />
             <Route path="/timetable" element={<Timetable />} />
-            <Route path="/query/new" element={<QueryForm />} />
+            <Route
+              path="/query/new"
+              element={<QueryForm key={location.search} />}
+            />
             <Route path="/query/:ref" element={<QueryStatus />} />
             <Route path="/leave/new" element={<Leave />} />
+            <Route path="/leave/:ref" element={<LeaveStatus />} />
             <Route path="/search" element={<SearchPage />} />
             <Route path="/help" element={<Help />} />
             <Route path="/directory" element={<Directory />} />

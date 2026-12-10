@@ -1,3 +1,4 @@
+import { AttendanceChart } from "./AttendanceChart";
 import { useFocusTrap } from "../lib/useFocusTrap";
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
@@ -93,24 +94,24 @@ export function CourseCard({
         {course.title}
         <ArrowUpRight size={17} />
       </Link>
-      <div className="percentage">
-        <strong>
-          {v.percent === null
-            ? v.heldSessions
-              ? "Not recorded"
-              : "No sessions yet"
-            : `${Math.round(v.percent)}%`}
-        </strong>
-        <span>
-          {v.attendedSessions} attended / {v.recordedSessions} recorded
-        </span>
-      </div>
-      <div
-        className="progress"
-        role="img"
-        aria-label={`${v.percent === null ? "No" : Math.round(v.percent)} percent recorded attendance`}
-      >
-        <i style={{ width: `${v.percent || 0}%` }} />
+      <div className="attendance-visual">
+        <AttendanceChart
+          attended={v.attendedSessions}
+          total={v.recordedSessions}
+        />
+        <div className="percentage">
+          <strong>
+            {v.percent === null
+              ? v.heldSessions
+                ? "Not recorded"
+                : "No sessions yet"
+              : Math.round(v.percent) + "%"}
+          </strong>
+          <span>
+            {v.attendedSessions} attended / {v.recordedSessions} recorded
+          </span>
+          <small>◉ Attended · ○ Other marked records</small>
+        </div>
       </div>
       <p className="completeness">
         {v.recordedSessions} of {v.heldSessions} held sessions recorded{" "}
@@ -229,6 +230,13 @@ export function SessionDetail({
 }) {
   useFocusTrap(true, ".sheet", close);
   const c = courses.find((c) => c.id === session.courseId)!;
+  const { state } = useApp();
+  const isPresent = records.some(
+    (r) =>
+      r.sessionId === session.id &&
+      r.studentId === state.studentId &&
+      r.state === "present",
+  );
   return (
     <div className="overlay" onClick={close}>
       <section
@@ -259,13 +267,23 @@ export function SessionDetail({
         </p>
         <Chip state={session.held} />
         <div className="stack">
-          <Link
-            className="button primary"
-            to={`/query/new?session=${session.id}`}
-            onClick={close}
-          >
-            Raise a query
-          </Link>
+          {isPresent ? (
+            <button
+              className="button"
+              disabled
+              title="This session is marked Present."
+            >
+              Raise a query: marked Present
+            </button>
+          ) : (
+            <Link
+              className="button primary"
+              to={`/query/new?session=${session.id}`}
+              onClick={close}
+            >
+              Raise a query
+            </Link>
+          )}
           <Link className="button" to={`/attendance/${c.id}`} onClick={close}>
             Course attendance detail
           </Link>

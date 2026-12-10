@@ -1780,14 +1780,14 @@
   {
     "sessionId": "c3-s7",
     "studentId": "DEMO-022-003",
-    "state": "present",
+    "state": "absent",
     "status": "provisional",
     "recordedAt": "2026-12-01T10:00:00+05:30"
   },
   {
     "sessionId": "c3-s8",
     "studentId": "DEMO-022-003",
-    "state": "absent",
+    "state": "present",
     "status": "final",
     "recordedAt": "2026-12-01T10:00:00+05:30"
   },

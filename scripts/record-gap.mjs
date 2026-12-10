@@ -1,6 +1,25 @@
+import { spawn } from "node:child_process";
 import { chromium } from "playwright";
 import { mkdirSync, renameSync } from "node:fs";
 mkdirSync("screenshots", { recursive: true });
+const server = spawn(
+  process.execPath,
+  [
+    "node_modules/vite/bin/vite.js",
+    "preview",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "4173",
+  ],
+  { windowsHide: true, stdio: "ignore" },
+);
+for (let i = 0; i < 40; i++) {
+  try {
+    if ((await fetch("http://127.0.0.1:4173")).ok) break;
+  } catch {}
+  await new Promise((r) => setTimeout(r, 250));
+}
 const browser = await chromium.launch();
 const context = await browser.newContext({
   viewport: { width: 390, height: 844 },
@@ -42,4 +61,5 @@ try {
   console.log("Saved screenshots/flow-03-gap-query-mobile.webm");
 } finally {
   await browser.close();
+  server.kill();
 }

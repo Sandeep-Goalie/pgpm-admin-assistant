@@ -1,3 +1,5 @@
+import { summarise } from "../lib/attendance";
+import { records } from "../lib/data";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -59,6 +61,12 @@ export default function MyDay() {
   const { state } = useApp();
   const student = students.find((s) => s.id === state.studentId)!;
   const today = sessions.filter((s) => s.date === config.demoToday);
+  const summaries = courses.map((c) =>
+    summarise(c.id, state.studentId, sessions, records, config),
+  );
+  const marked = summaries.reduce((n, s) => n + s.recordedSessions, 0);
+  const attended = summaries.reduce((n, s) => n + s.attendedSessions, 0);
+  const gaps = summaries.filter((s) => s.gap).length;
   const [detail, setDetail] = useState<Session | null>(null);
   return (
     <>
@@ -80,6 +88,38 @@ export default function MyDay() {
       </div>
       <div className="home-grid">
         <div className="main-column">
+          <section className="day-glance" aria-label="Day at a glance">
+            <div className="glance-intro">
+              <span className="eyebrow">DAY AT A GLANCE</span>
+              <h2>Everything important, in one place.</h2>
+              <p>
+                Use the signals below to decide what needs your attention first.
+              </p>
+            </div>
+            <div>
+              <strong>
+                {marked
+                  ? Math.round((attended / marked) * 100) + "%"
+                  : "Not recorded"}
+              </strong>
+              <h3>Recorded attendance</h3>
+              <p>
+                {attended} attended / {marked} marked across 6 courses
+              </p>
+            </div>
+            <div>
+              <strong>{today.length}</strong>
+              <h3>Sessions today</h3>
+              <p>All times in IST</p>
+            </div>
+            <div>
+              <strong>{gaps ? "◇" : "✓"}</strong>
+              <h3>
+                {gaps ? gaps + " gap to review" : "Records look complete"}
+              </h3>
+              <p>Based on synthetic demo data</p>
+            </div>
+          </section>
           <Alerts />
           <Section
             title="Today’s sessions"
@@ -133,11 +173,11 @@ export default function MyDay() {
         </div>
         <aside className="side-column">
           <div className="day-note">
-            <span className="eyebrow">YOUR STUDENT WORKSPACE</span>
+            <span className="eyebrow">YOUR PGPM CONTROL CENTRE</span>
             <h2>
-              Know where you stand.
+              See what needs
               <br />
-              Know what’s next.
+              your attention.
             </h2>
             <p>
               One view for the details that matter, with a clear next step when

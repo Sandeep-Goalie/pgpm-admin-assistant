@@ -20,7 +20,18 @@ export default function QueryForm() {
   const [courseId, setCourse] = useState(
     pre?.courseId || params.get("course") || "c3",
   );
-  const [sessionId, setSession] = useState(pre?.id || `${courseId}-s7`);
+  const eligible = (id: string) =>
+    sessions.find(
+      (s) =>
+        s.courseId === id &&
+        records.some(
+          (r) =>
+            r.sessionId === s.id &&
+            r.studentId === state.studentId &&
+            r.state !== "present",
+        ),
+    )?.id || `${id}-s1`;
+  const [sessionId, setSession] = useState(pre?.id || eligible(courseId));
   const [statement, setStatement] = useState("");
   const [action, setAction] = useState(
     "Please verify the relevant records and update if confirmed.",
@@ -32,6 +43,7 @@ export default function QueryForm() {
   const record = records.find(
     (r) => r.sessionId === sessionId && r.studentId === state.studentId,
   );
+  const isPresent = record?.state === "present";
   const shown =
     session.held === "class-not-conducted"
       ? "Class Not Conducted"
@@ -46,6 +58,12 @@ export default function QueryForm() {
     `Assistant note: ${assistantNote}`,
   ].join("\n");
   function submit() {
+    if (isPresent) {
+      setMessage(
+        "This session is marked Present. Choose another session to raise a query.",
+      );
+      return;
+    }
     if (!statement.trim() || !action.trim()) {
       setMessage(
         "Add your student statement and requested action before continuing.",
@@ -93,6 +111,12 @@ export default function QueryForm() {
             Synthetic demo only. Nothing will be sent. Do not enter real
             personal information.
           </p>
+          {isPresent && (
+            <p className="notice">
+              This session is marked Present. Select a different session to
+              raise an attendance query.
+            </p>
+          )}
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -105,7 +129,7 @@ export default function QueryForm() {
                 value={courseId}
                 onChange={(e) => {
                   setCourse(e.target.value);
-                  setSession(`${e.target.value}-s7`);
+                  setSession(eligible(e.target.value));
                   setPreview(false);
                 }}
               >
@@ -176,7 +200,11 @@ export default function QueryForm() {
               </p>
             </div>
             <p className="assistant-note">{assistantNote}</p>
-            <button className="button primary" type="submit">
+            <button
+              className="button primary"
+              type="submit"
+              disabled={isPresent}
+            >
               Preview draft
             </button>
           </form>
@@ -206,7 +234,11 @@ export default function QueryForm() {
                 >
                   <Download size={16} /> Download .txt
                 </button>
-                <button className="button primary" onClick={submit}>
+                <button
+                  className="button primary"
+                  onClick={submit}
+                  disabled={isPresent}
+                >
                   Submit demo
                 </button>
               </div>

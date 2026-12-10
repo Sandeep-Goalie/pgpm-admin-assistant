@@ -135,6 +135,8 @@ students.forEach((student, pi) =>
     held.forEach((s, j) => {
       let state =
         j >= recorded ? "not-marked" : j < target ? "present" : "absent";
+      if (pi === 2 && ci === 2 && j === 6) state = "absent";
+      if (pi === 2 && ci === 2 && j === 7) state = "present";
       if (j === 1 && state === "present") state = "late";
       if (j === 2 && state === "present") state = "sanctioned-leave";
       records.push({

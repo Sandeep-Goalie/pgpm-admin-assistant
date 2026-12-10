@@ -72,6 +72,7 @@ export type LeaveRequest = {
   approverRole: string;
   expectedTurnaround: string;
   status: string;
+  timeline?: { step: string; at: string }[];
 };
 export type Announcement = {
   id: string;
