@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { MessageCircle, Send, BookOpen } from "lucide-react";
 import { answer, type Answer } from "../assistant/retrieve";
@@ -12,10 +12,14 @@ const suggestions = [
 export default function Assistant({ drawer = false }: { drawer?: boolean }) {
   const { state } = useApp();
   const [input, setInput] = useState("");
-  const [mode, setMode] = useState("Navigation Guide");
+  const conversation = useRef<HTMLDivElement>(null);
   const [messages, setMessages] = useState<
     { question: string; reply: Answer }[]
   >([]);
+  useEffect(() => {
+    if (conversation.current)
+      conversation.current.scrollTop = conversation.current.scrollHeight;
+  }, [messages.length]);
   function ask(q: string) {
     if (!q.trim()) return;
     setMessages((m) => [
@@ -58,32 +62,20 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
             <small>Approved demo content only · No external AI</small>
           </div>
         </div>
-        <label className="mode-label">
-          Mode
-          <select value={mode} onChange={(e) => setMode(e.target.value)}>
-            {[
-              "Navigation Guide",
-              "Query Resolver",
-              "Attendance query drafter",
-            ].map((m) => (
-              <option key={m}>{m}</option>
-            ))}
-          </select>
-        </label>
-        {mode === "Attendance query drafter" && (
-          <Link className="button" to="/query/new">
-            Open structured query drafter
-          </Link>
-        )}
-        <div className="conversation" aria-live="polite">
+        <div
+          className="conversation"
+          ref={conversation}
+          role="log"
+          aria-label="Helper conversation"
+          aria-live="polite"
+        >
           {!messages.length && (
             <div className="chat-welcome">
               <BookOpen size={31} />
               <h2>What can I help you find?</h2>
               <p>
-                I use the local demo library and show a source with every
-                answer. When I do not have one, I’ll help you find the right
-                next step.
+                Ask about navigation, demo policies or attendance queries. I’ll
+                find the right route and show my source.
               </p>
             </div>
           )}
@@ -118,13 +110,15 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
               </article>
             </div>
           ))}
-        </div>
-        <div className="suggestions">
-          {suggestions.map((q) => (
-            <button key={q} onClick={() => ask(q)}>
-              {q}
-            </button>
-          ))}
+          {!messages.length && (
+            <div className="suggestions">
+              {suggestions.map((q) => (
+                <button key={q} onClick={() => ask(q)}>
+                  {q}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
         <form
           className="chat-input"
@@ -140,6 +134,7 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
             Ask the helper
           </label>
           <input
+            autoFocus={drawer}
             id={drawer ? "drawer-question" : "helper-question"}
             value={input}
             onChange={(e) => setInput(e.target.value)}

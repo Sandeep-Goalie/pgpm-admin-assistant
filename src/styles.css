@@ -1372,13 +1372,6 @@ mark {
   color: var(--muted);
   margin-top: 6px;
 }
-.mode-label {
-  margin: 16px 0;
-  font-size: 0.7rem;
-}
-.mode-label select {
-  font-size: 0.75rem;
-}
 .chat-welcome {
   padding: 35px 10px 20px;
   text-align: center;
@@ -2673,5 +2666,113 @@ mark {
   .attendance-donut {
     width: 76px;
     height: 76px;
+  }
+}
+
+/* Keep the composer in view while the conversation scrolls independently. */
+.helper-drawer {
+  overflow: hidden;
+}
+.drawer-heading {
+  flex-shrink: 0;
+}
+.assistant-content {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.assistant-page {
+  height: calc(100dvh - 180px);
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.assistant-page > .text-link,
+.assistant-page > .page-intro {
+  flex-shrink: 0;
+}
+.assistant-page > .page-intro {
+  margin-bottom: 16px;
+}
+.assistant-content .chat-box,
+.assistant-page .chat-box {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.chat-heading {
+  flex-shrink: 0;
+  padding-bottom: 12px;
+}
+.conversation {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 2px;
+  scrollbar-gutter: stable;
+}
+.chat-welcome {
+  padding: 24px 10px 12px;
+}
+.chat-welcome p {
+  margin-bottom: 0;
+}
+.conversation .suggestions {
+  margin: 12px 0 4px;
+}
+.chat-input {
+  flex-shrink: 0;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+  margin: 0;
+  padding-top: 12px;
+  padding-bottom: 2px;
+}
+.chat-input input {
+  min-width: 0;
+}
+.assistant-page .page-intro h1 {
+  margin-top: 4px;
+}
+.helper-drawer .chat-welcome h2 {
+  font-size: 1.1rem;
+}
+@media (max-width: 767px) {
+  .assistant-page {
+    height: calc(100dvh - 215px);
+  }
+  .assistant-page > .text-link {
+    margin-top: 0;
+    min-height: 44px;
+  }
+  .assistant-page .page-intro {
+    margin: 4px 0 12px;
+  }
+  .assistant-page .page-intro .eyebrow,
+  .assistant-page .page-intro p {
+    display: none;
+  }
+  .assistant-page .page-intro h1 {
+    font-size: 1.35rem;
+    margin: 0;
+  }
+  .assistant-page .chat-box {
+    padding: 14px;
+  }
+  .chat-welcome {
+    padding: 18px 4px 10px;
+  }
+  .chat-heading {
+    padding-bottom: 10px;
+  }
+  .conversation .suggestions {
+    gap: 7px;
+  }
+  .chat-input {
+    padding-top: 10px;
   }
 }
