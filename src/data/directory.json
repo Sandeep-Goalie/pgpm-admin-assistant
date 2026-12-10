@@ -2,7 +2,8 @@
   {
     "need": "Course materials and Marketing slides",
     "whereItLives": "WiseNet",
-    "howToGetThere": "WiseNet > PGPM (demo) > course > Materials"
+    "howToGetThere": "Open WiseNet / eKOSH, sign in, then choose your course materials.",
+    "externalUrl": "https://ekosh.spjimr.org/login/index.php"
   },
   {
     "need": "Attendance records",

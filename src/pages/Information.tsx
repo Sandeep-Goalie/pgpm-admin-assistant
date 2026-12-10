@@ -67,7 +67,8 @@ export function Directory() {
       </div>
       <Section title="Your resource directory">
         <p className="muted">
-          Demo links show the destination. They do not connect to real portals.
+          WiseNet opens its external sign-in page in a new tab. Other links
+          preview demo destinations.
         </p>
         <div className="directory-list">
           {directory.map((d) => (
@@ -77,16 +78,32 @@ export function Directory() {
                 <p>{d.howToGetThere}</p>
               </div>
               <span className="chip">{d.whereItLives}</span>
-              <button
-                className="button"
-                onClick={() =>
-                  setPlaceholder(
-                    `This would link to ${d.whereItLives}. Demo destination: ${d.howToGetThere}. No external system was opened.`,
-                  )
-                }
-              >
-                <ExternalLink size={16} /> Open demo link
-              </button>
+              {d.externalUrl ? (
+                <a
+                  className="button"
+                  href={d.externalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerPolicy="no-referrer"
+                >
+                  <ExternalLink size={16} /> Open WiseNet
+                  <span className="sr-only">
+                    {" "}
+                    (opens external site in a new tab)
+                  </span>
+                </a>
+              ) : (
+                <button
+                  className="button"
+                  onClick={() =>
+                    setPlaceholder(
+                      `This would link to ${d.whereItLives}. Demo destination: ${d.howToGetThere}. No external system was opened.`,
+                    )
+                  }
+                >
+                  <ExternalLink size={16} /> Open demo link
+                </button>
+              )}
             </article>
           ))}
         </div>

@@ -64,7 +64,7 @@
   {
     "id": "materials",
     "title": "Where course materials live",
-    "body": "Marketing slides and other course materials live in WiseNet (demo). Open Where things live for navigation instructions. Links are placeholders.",
+    "body": "Course materials live in WiseNet, also called eKOSH. Open Where things live and choose Open WiseNet for the external institutional sign-in page. Sign in there with your institutional account. The prototype does not access course content or credentials. The Marketing course example here is synthetic.",
     "keywords": [
       "marketing",
       "slides",

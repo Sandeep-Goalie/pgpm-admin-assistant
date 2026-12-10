@@ -96,4 +96,5 @@ export type DirectoryEntry = {
   need: string;
   whereItLives: string;
   howToGetThere: string;
+  externalUrl?: string;
 };

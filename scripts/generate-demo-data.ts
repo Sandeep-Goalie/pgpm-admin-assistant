@@ -215,7 +215,7 @@ save("help", [
   article(
     "materials",
     "Where course materials live",
-    "Marketing slides and other course materials live in WiseNet (demo). Open Where things live for navigation instructions. Links are placeholders.",
+    "Course materials live in WiseNet, also called eKOSH. Open Where things live and choose Open WiseNet for the external institutional sign-in page. Sign in there with your institutional account. The prototype does not access course content or credentials. The Marketing course example here is synthetic.",
     ["marketing", "slides", "materials", "wisenet", "notes"],
     "/directory",
   ),
@@ -289,7 +289,9 @@ save("directory", [
   {
     need: "Course materials and Marketing slides",
     whereItLives: "WiseNet",
-    howToGetThere: "WiseNet > PGPM (demo) > course > Materials",
+    howToGetThere:
+      "Open WiseNet / eKOSH, sign in, then choose your course materials.",
+    externalUrl: "https://ekosh.spjimr.org/login/index.php",
   },
   {
     need: "Attendance records",

@@ -17,6 +17,7 @@ import {
   students,
   config,
   announcements,
+  directory,
 } from "../lib/data";
 import { dateLabel } from "../lib/format";
 import {
@@ -233,6 +234,24 @@ export default function MyDay() {
                   </Link>
                 );
               })}
+              {directory.find((d) => d.whereItLives === "WiseNet")
+                ?.externalUrl && (
+                <a
+                  href={
+                    directory.find((d) => d.whereItLives === "WiseNet")!
+                      .externalUrl
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  referrerPolicy="no-referrer"
+                >
+                  <Files size={19} /> Open WiseNet
+                  <span className="sr-only">
+                    {" "}
+                    (opens external site in a new tab)
+                  </span>
+                </a>
+              )}
             </div>
           </Section>
           <Section
