@@ -81,7 +81,7 @@ courses.forEach((c, i) => {
       date,
       start,
       end: ["10:30", "12:30", "15:30"][i % 3],
-      room: `CR-${i + 1} (demo)`,
+      room: ["C2-11", "C3-10", "C3-07", "Dome-1", "Dome-2", "C2-11"][i],
       held: j < heldCount ? "held" : "scheduled",
     });
   }

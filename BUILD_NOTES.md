@@ -19,3 +19,5 @@ Deployment: public source repository is https://github.com/Sandeep-Goalie/pgpm-a
 Design update: purple-and-orange screenshot reference, attendance doughnut charts, persistent header theme toggle, disabled query controls for Present records, and explained review statuses. Mobile prototype: https://sandeep-goalie.github.io/pgpm-admin-assistant/mobile.html. The mobile entry shows a phone frame on desktop and fills the screen on phones; it is a web prototype, not a native application.
 
 WiseNet access update: explicit user-initiated external sign-in link added to My Day and the directory. Destination: https://ekosh.spjimr.org/login/index.php. New tab, no referrer, no credential handling or automated integration.
+
+Classroom update: all synthetic sessions now use C2-11, C3-10, C3-07, Dome-1 or Dome-2, as requested. Timetable, session details, search and screenshots derive from the same seeded dataset.

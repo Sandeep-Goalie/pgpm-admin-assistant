@@ -6,7 +6,7 @@
     "date": "2026-10-01",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -16,7 +16,7 @@
     "date": "2026-10-08",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -26,7 +26,7 @@
     "date": "2026-10-15",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -36,7 +36,7 @@
     "date": "2026-10-22",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -46,7 +46,7 @@
     "date": "2026-10-29",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -56,7 +56,7 @@
     "date": "2026-11-02",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -66,7 +66,7 @@
     "date": "2026-11-03",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -76,7 +76,7 @@
     "date": "2026-11-09",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -86,7 +86,7 @@
     "date": "2026-11-10",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -96,7 +96,7 @@
     "date": "2026-11-16",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -106,7 +106,7 @@
     "date": "2026-11-17",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -116,7 +116,7 @@
     "date": "2026-11-23",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -126,7 +126,7 @@
     "date": "2026-11-24",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -136,7 +136,7 @@
     "date": "2026-11-27",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -146,7 +146,7 @@
     "date": "2026-11-30",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -156,7 +156,7 @@
     "date": "2026-12-01",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -166,7 +166,7 @@
     "date": "2026-12-07",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -176,7 +176,7 @@
     "date": "2026-12-08",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -186,7 +186,7 @@
     "date": "2026-12-11",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "scheduled"
   },
   {
@@ -196,7 +196,7 @@
     "date": "2026-12-14",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-1 (demo)",
+    "room": "C2-11",
     "held": "scheduled"
   },
   {
@@ -206,7 +206,7 @@
     "date": "2026-10-01",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -216,7 +216,7 @@
     "date": "2026-10-08",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -226,7 +226,7 @@
     "date": "2026-10-15",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -236,7 +236,7 @@
     "date": "2026-10-22",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -246,7 +246,7 @@
     "date": "2026-10-29",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -256,7 +256,7 @@
     "date": "2026-11-02",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -266,7 +266,7 @@
     "date": "2026-11-03",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -276,7 +276,7 @@
     "date": "2026-11-09",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -286,7 +286,7 @@
     "date": "2026-11-10",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -296,7 +296,7 @@
     "date": "2026-11-16",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -306,7 +306,7 @@
     "date": "2026-11-17",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -316,7 +316,7 @@
     "date": "2026-11-23",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -326,7 +326,7 @@
     "date": "2026-11-24",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -336,7 +336,7 @@
     "date": "2026-11-27",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -346,7 +346,7 @@
     "date": "2026-11-30",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -356,7 +356,7 @@
     "date": "2026-12-01",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -366,7 +366,7 @@
     "date": "2026-12-07",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -376,7 +376,7 @@
     "date": "2026-12-08",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "held"
   },
   {
@@ -386,7 +386,7 @@
     "date": "2026-12-11",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "scheduled"
   },
   {
@@ -396,7 +396,7 @@
     "date": "2026-12-14",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-2 (demo)",
+    "room": "C3-10",
     "held": "scheduled"
   },
   {
@@ -406,7 +406,7 @@
     "date": "2026-10-01",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -416,7 +416,7 @@
     "date": "2026-10-08",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -426,7 +426,7 @@
     "date": "2026-10-15",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -436,7 +436,7 @@
     "date": "2026-10-22",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -446,7 +446,7 @@
     "date": "2026-10-29",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -456,7 +456,7 @@
     "date": "2026-11-02",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -466,7 +466,7 @@
     "date": "2026-11-03",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -476,7 +476,7 @@
     "date": "2026-11-09",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -486,7 +486,7 @@
     "date": "2026-11-10",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -496,7 +496,7 @@
     "date": "2026-11-16",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -506,7 +506,7 @@
     "date": "2026-11-17",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -516,7 +516,7 @@
     "date": "2026-11-23",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -526,7 +526,7 @@
     "date": "2026-11-24",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -536,7 +536,7 @@
     "date": "2026-11-27",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -546,7 +546,7 @@
     "date": "2026-11-30",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -556,7 +556,7 @@
     "date": "2026-12-01",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "held"
   },
   {
@@ -566,7 +566,7 @@
     "date": "2026-12-11",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "scheduled"
   },
   {
@@ -576,7 +576,7 @@
     "date": "2026-12-15",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "scheduled"
   },
   {
@@ -586,7 +586,7 @@
     "date": "2026-12-16",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "scheduled"
   },
   {
@@ -596,7 +596,7 @@
     "date": "2027-01-12",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-3 (demo)",
+    "room": "C3-07",
     "held": "scheduled"
   },
   {
@@ -606,7 +606,7 @@
     "date": "2026-10-02",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -616,7 +616,7 @@
     "date": "2026-10-09",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -626,7 +626,7 @@
     "date": "2026-10-16",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -636,7 +636,7 @@
     "date": "2026-10-23",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -646,7 +646,7 @@
     "date": "2026-10-30",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -656,7 +656,7 @@
     "date": "2026-11-04",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -666,7 +666,7 @@
     "date": "2026-11-05",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -676,7 +676,7 @@
     "date": "2026-11-11",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -686,7 +686,7 @@
     "date": "2026-11-12",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -696,7 +696,7 @@
     "date": "2026-11-18",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -706,7 +706,7 @@
     "date": "2026-11-19",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -716,7 +716,7 @@
     "date": "2026-11-25",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -726,7 +726,7 @@
     "date": "2026-11-26",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -736,7 +736,7 @@
     "date": "2026-12-02",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -746,7 +746,7 @@
     "date": "2026-12-03",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -756,7 +756,7 @@
     "date": "2026-12-04",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -766,7 +766,7 @@
     "date": "2026-12-09",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -776,7 +776,7 @@
     "date": "2026-12-10",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "held"
   },
   {
@@ -786,7 +786,7 @@
     "date": "2026-12-15",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "scheduled"
   },
   {
@@ -796,7 +796,7 @@
     "date": "2027-01-13",
     "start": "09:00",
     "end": "10:30",
-    "room": "CR-4 (demo)",
+    "room": "Dome-1",
     "held": "scheduled"
   },
   {
@@ -806,7 +806,7 @@
     "date": "2026-10-02",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -816,7 +816,7 @@
     "date": "2026-10-09",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -826,7 +826,7 @@
     "date": "2026-10-16",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -836,7 +836,7 @@
     "date": "2026-10-23",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -846,7 +846,7 @@
     "date": "2026-10-30",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -856,7 +856,7 @@
     "date": "2026-11-04",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -866,7 +866,7 @@
     "date": "2026-11-05",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -876,7 +876,7 @@
     "date": "2026-11-11",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -886,7 +886,7 @@
     "date": "2026-11-12",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -896,7 +896,7 @@
     "date": "2026-11-18",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -906,7 +906,7 @@
     "date": "2026-11-19",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -916,7 +916,7 @@
     "date": "2026-11-25",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -926,7 +926,7 @@
     "date": "2026-11-26",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -936,7 +936,7 @@
     "date": "2026-12-02",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -946,7 +946,7 @@
     "date": "2026-12-03",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -956,7 +956,7 @@
     "date": "2026-12-04",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -966,7 +966,7 @@
     "date": "2026-12-09",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -976,7 +976,7 @@
     "date": "2026-12-10",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "held"
   },
   {
@@ -986,7 +986,7 @@
     "date": "2026-12-15",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "scheduled"
   },
   {
@@ -996,7 +996,7 @@
     "date": "2027-01-13",
     "start": "11:00",
     "end": "12:30",
-    "room": "CR-5 (demo)",
+    "room": "Dome-2",
     "held": "class-not-conducted"
   },
   {
@@ -1006,7 +1006,7 @@
     "date": "2026-10-02",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1016,7 +1016,7 @@
     "date": "2026-10-09",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1026,7 +1026,7 @@
     "date": "2026-10-16",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1036,7 +1036,7 @@
     "date": "2026-10-23",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1046,7 +1046,7 @@
     "date": "2026-10-30",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1056,7 +1056,7 @@
     "date": "2026-11-04",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1066,7 +1066,7 @@
     "date": "2026-11-05",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1076,7 +1076,7 @@
     "date": "2026-11-11",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1086,7 +1086,7 @@
     "date": "2026-11-12",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1096,7 +1096,7 @@
     "date": "2026-11-18",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1106,7 +1106,7 @@
     "date": "2026-11-19",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1116,7 +1116,7 @@
     "date": "2026-11-25",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1126,7 +1126,7 @@
     "date": "2026-11-26",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1136,7 +1136,7 @@
     "date": "2026-12-02",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1146,7 +1146,7 @@
     "date": "2026-12-03",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1156,7 +1156,7 @@
     "date": "2026-12-04",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1166,7 +1166,7 @@
     "date": "2026-12-09",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1176,7 +1176,7 @@
     "date": "2026-12-10",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "held"
   },
   {
@@ -1186,7 +1186,7 @@
     "date": "2026-12-15",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "scheduled"
   },
   {
@@ -1196,7 +1196,7 @@
     "date": "2027-01-13",
     "start": "14:00",
     "end": "15:30",
-    "room": "CR-6 (demo)",
+    "room": "C2-11",
     "held": "scheduled"
   }
 ]
