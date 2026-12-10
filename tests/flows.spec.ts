@@ -39,7 +39,7 @@ test("all six courses, today, filter, empty day and directory", async ({
   await page.goto("/#/timetable?day=2026-12-12");
   await expect(page.getByText("No sessions today")).toBeVisible();
   await page.goto("/#/directory");
-  await expect(page.getByRole('link',{name:/Open WiseNet/})).toHaveAttribute('href','https://ekosh.spjimr.org/login/index.php');
+  await expect(page.getByRole('link',{name:/Open WiseNet/})).toHaveAttribute('href','https://wisenet.spjimr.org/login/index.php');
   await expect(page.getByRole('link',{name:/Open WiseNet/})).toHaveAttribute('target','_blank');
   await page.getByRole("button", { name: "Open demo link" }).first().click();
   await expect(page.getByRole("status")).toContainText(
