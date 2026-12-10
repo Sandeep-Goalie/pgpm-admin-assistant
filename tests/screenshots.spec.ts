@@ -45,12 +45,12 @@ test("capture the report screens and gap flow recording", async ({
   if (!mobile) await shot("06-search-desktop");
   await page.goto("/#/assistant");
   await page
-    .getByLabel("Ask the helper", { exact: true })
+    .getByLabel("Ask Copilot", { exact: true })
     .fill("Where are the Marketing slides?");
   await page.getByRole("button", { name: "Send question" }).click();
   if (mobile) await shot("07-helper-answer-mobile");
   await page
-    .getByLabel("Ask the helper", { exact: true })
+    .getByLabel("Ask Copilot", { exact: true })
     .fill("What's my grade in Finance?");
   await page.getByRole("button", { name: "Send question" }).click();
   if (mobile) await shot("07-helper-handoff-mobile");

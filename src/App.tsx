@@ -279,20 +279,20 @@ function Shell() {
         <button
           className="helper-fab"
           onClick={() => setDrawer(!drawer)}
-          aria-label="Open chat helper"
+          aria-label="Open Copilot"
         >
-          <MessageCircle size={21} /> Chat helper
+          <MessageCircle size={21} /> Copilot
         </button>
       )}
       {drawer && state.helper && (
-        <aside className="helper-drawer" aria-label="Chat helper drawer">
+        <aside className="helper-drawer" aria-label="Copilot drawer">
           <div className="drawer-heading">
-            <h2>Chat helper</h2>
+            <h2>Copilot</h2>
             <button
               className="icon-button"
               autoFocus
               onClick={() => setDrawer(false)}
-              aria-label="Close chat helper"
+              aria-label="Close Copilot"
             >
               <X size={21} />
             </button>
@@ -316,7 +316,7 @@ function Shell() {
         {state.helper && (
           <NavLink to="/assistant">
             <MessageCircle size={20} />
-            Helper
+            Copilot
           </NavLink>
         )}
         <button onClick={() => setMore(!more)} aria-expanded={more}>

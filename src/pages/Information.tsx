@@ -179,7 +179,7 @@ export function SearchPage() {
           No results?{" "}
           {state.helper && (
             <>
-              <Link to="/assistant">Ask the helper</Link> or{" "}
+              <Link to="/assistant">Ask Copilot</Link> or{" "}
             </>
           )}
           see <Link to="/directory">Where things live</Link>.

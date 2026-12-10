@@ -3,6 +3,25 @@ import { Link } from "react-router-dom";
 import { MessageCircle, Send, BookOpen } from "lucide-react";
 import { answer, type Answer } from "../assistant/retrieve";
 import { useApp } from "../context";
+import { directory } from "../lib/data";
+
+function replyLink(reply: Answer) {
+  if (reply.handoff) return "Raise a general query";
+  if (reply.route.startsWith("/help")) return "Read the policy and FAQ";
+  if (reply.route.startsWith("/attendance")) return "View your attendance";
+  return (
+    (
+      {
+        "/leave/new": "Apply for leave",
+        "/query/new": "Draft an attendance query",
+        "/directory": "See where things live",
+        "/timetable": "Open your timetable",
+        "/search": "Search the workspace",
+        "/about": "Read about your data",
+      } as Record<string, string>
+    )[reply.route] || "Open details"
+  );
+}
 const suggestions = [
   "Where do I apply for leave?",
   "What does provisional mean?",
@@ -31,7 +50,7 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
   if (!state.helper)
     return (
       <section className="panel">
-        <h1>Chat helper is switched off</h1>
+        <h1>Copilot is switched off</h1>
         <p>All information is still available through normal screens.</p>
         <Link to="/settings">Settings</Link>
       </section>
@@ -46,7 +65,7 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
           <div className="page-intro">
             <div>
               <span className="eyebrow">OPTIONAL, LOCAL, SOURCE-BASED</span>
-              <h1>Chat helper</h1>
+              <h1>Copilot</h1>
               <p>
                 Find a screen, understand a demo policy or start a query draft.
               </p>
@@ -58,24 +77,25 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
         <div className="chat-heading">
           <MessageCircle size={23} />
           <div>
-            <strong>Your admin guide</strong>
-            <small>Approved demo content only · No external AI</small>
+            <strong>Copilot</strong>
+            <small>Your student admin guide</small>
           </div>
         </div>
         <div
           className="conversation"
           ref={conversation}
           role="log"
-          aria-label="Helper conversation"
+          aria-label="Copilot conversation"
           aria-live="polite"
         >
           {!messages.length && (
             <div className="chat-welcome">
               <BookOpen size={31} />
-              <h2>What can I help you find?</h2>
+              <h2>Hi, I’m Copilot. How can I help?</h2>
               <p>
-                Ask about navigation, demo policies or attendance queries. I’ll
-                find the right route and show my source.
+                Ask me about leave, attendance or your timetable. I’ll explain
+                what you need and share a link to open it. I use demo
+                information.
               </p>
             </div>
           )}
@@ -83,30 +103,32 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
             <div key={i} className="chat-turn">
               <p className="question">{m.question}</p>
               <article className={m.reply.handoff ? "reply handoff" : "reply"}>
-                <strong>
-                  {m.reply.handoff
-                    ? "Let’s route this to a person"
-                    : "From the demo library"}
-                </strong>
+                <strong className="reply-author">Copilot</strong>
                 <p>{m.reply.text}</p>
+                <p className="reply-links">
+                  <Link to={m.reply.route}>{replyLink(m.reply)}</Link>
+                  {m.reply.article?.id === "materials" &&
+                    directory
+                      .filter((entry) => entry.externalUrl)
+                      .map((entry) => (
+                        <a
+                          key={entry.externalUrl}
+                          href={entry.externalUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          Open {entry.whereItLives} (new tab)
+                        </a>
+                      ))}
+                  {m.reply.route.startsWith("/attendance") && (
+                    <Link
+                      to={`/query/new?course=${m.reply.route.split("/").at(-1)}`}
+                    >
+                      Draft a query
+                    </Link>
+                  )}
+                </p>
                 <p className="source">Source: {m.reply.source}</p>
-                <Link className="button small" to={m.reply.route}>
-                  {m.reply.handoff
-                    ? "Raise a general query"
-                    : m.reply.route.startsWith("/help")
-                      ? "Open source article"
-                      : m.reply.route === "/query/new"
-                        ? "Open structured query drafter"
-                        : "Open related screen"}
-                </Link>
-                {m.reply.route.startsWith("/attendance") && (
-                  <Link
-                    className="button small"
-                    to={`/query/new?course=${m.reply.route.split("/").at(-1)}`}
-                  >
-                    Draft a query
-                  </Link>
-                )}
               </article>
             </div>
           ))}
@@ -131,14 +153,14 @@ export default function Assistant({ drawer = false }: { drawer?: boolean }) {
             className="sr-only"
             htmlFor={drawer ? "drawer-question" : "helper-question"}
           >
-            Ask the helper
+            Ask Copilot
           </label>
           <input
             autoFocus={drawer}
             id={drawer ? "drawer-question" : "helper-question"}
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="Ask an admin question…"
+            placeholder="Message Copilot…"
           />
           <button aria-label="Send question" className="icon-button primary">
             <Send size={20} />

@@ -40,7 +40,7 @@ export default function Settings() {
         <Section title="Your preferences">
           <label className="toggle-row">
             <span>
-              Chat helper<small>Optional, all screens work without it.</small>
+              Copilot<small>Optional, all screens work without it.</small>
             </span>
             <input
               type="checkbox"

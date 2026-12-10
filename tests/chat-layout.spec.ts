@@ -1,7 +1,7 @@
 import { test, expect, type Locator, type Page } from "@playwright/test";
 async function visibleComposer(page: Page, root: Locator, bottomInset = 0) {
   const input = root.getByRole("textbox", {
-    name: "Ask the helper",
+    name: "Ask Copilot",
     exact: true,
   });
   await expect(input).toBeVisible();
@@ -29,7 +29,7 @@ test("one helper keeps its composer visible immediately and during long conversa
   await page.reload();
   if (info.project.name === "desktop") {
     await page.setViewportSize({ width: 1440, height: 600 });
-    await page.getByRole("button", { name: "Open chat helper" }).click();
+    await page.getByRole("button", { name: "Open Copilot" }).click();
     const drawer = page.locator(".helper-drawer");
     await visibleComposer(page, drawer);
     for (const q of [
@@ -39,7 +39,7 @@ test("one helper keeps its composer visible immediately and during long conversa
       "What's my grade in Finance?",
     ]) {
       await drawer
-        .getByRole("textbox", { name: "Ask the helper", exact: true })
+        .getByRole("textbox", { name: "Ask Copilot", exact: true })
         .fill(q);
       await drawer.getByRole("button", { name: "Send question" }).click();
       await visibleComposer(page, drawer);
@@ -55,7 +55,7 @@ test("one helper keeps its composer visible immediately and during long conversa
     await page.screenshot({
       path: "screenshots/16-unified-helper-desktop.png",
     });
-    await page.getByRole("button", { name: "Close chat helper" }).click();
+    await page.getByRole("button", { name: "Close Copilot" }).click();
   }
   await page.goto("/#/assistant");
   await page.evaluate(() => scrollTo(0, 0));
@@ -67,7 +67,7 @@ test("one helper keeps its composer visible immediately and during long conversa
     "Why are some sessions missing?",
   ]) {
     await helper
-      .getByRole("textbox", { name: "Ask the helper", exact: true })
+      .getByRole("textbox", { name: "Ask Copilot", exact: true })
       .fill(q);
     await helper.getByRole("button", { name: "Send question" }).click();
     await visibleComposer(

@@ -2,6 +2,22 @@ import Fuse from "fuse.js";
 import { articles, courses, sessions, records, config } from "../lib/data";
 import { summarise } from "../lib/attendance";
 import type { HelpArticle } from "../types";
+const chatReplies: Record<string, string> = {
+  leave:
+    "You can apply for medical or personal leave here. Enter your From and To dates, add a reason and attach any supporting evidence if needed. In this demo, the Programme Office leave reviewer reviews requests, with an example turnaround of 2 working days. These are placeholders, not confirmed policy.",
+  materials:
+    "You’ll find your course materials and slides on WiseNet. Open the link below, sign in with your institutional account and choose your course. This prototype doesn’t access your content or credentials; the Marketing example is synthetic.",
+  query:
+    "I can help you start an attendance query. Choose your course and session, explain what happened and add the action you’re requesting. You can then copy or download your draft. Demo submit sends nothing; authorised staff need to review any record changes.",
+  provisional:
+    "Provisional means your record is still waiting for staff review. Final means it has completed the demo review process, and Mixed means your course has both types. These labels don’t guarantee that every session has been recorded. You can read more below.",
+  missing:
+    "A missing or unmarked session means there’s no marked attendance record available yet. Compare held sessions with recorded sessions to spot a gap. I can’t tell what caused it, but you can open Attendance, choose the session and draft a query for review.",
+  timetable:
+    "You can check your timetable in day, week or month view. Select a session to see its room, faculty and status. All times are in IST. Open your timetable below.",
+  contact:
+    "For help with an attendance record, start a structured query draft for the PGPM Programme Office (demo). I can point you to the form below. This prototype isn’t connected to staff and won’t send the draft for you.",
+};
 const fuse = new Fuse(articles, {
   keys: [{ name: "keywords", weight: 3 }, { name: "title", weight: 2 }, "body"],
   threshold: 0.35,
@@ -66,7 +82,7 @@ export function answer(question: string, studentId: string): Answer {
   if (!match) return handoff();
   return {
     handoff: false,
-    text: match.body,
+    text: chatReplies[match.id] || match.body,
     article: match,
     source: `${match.title}, ${match.sourceDoc}, last reviewed 9 Dec 2026`,
     route: match.route === "/help" ? `/help#${match.id}` : match.route,

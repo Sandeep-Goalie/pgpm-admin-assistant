@@ -39,8 +39,12 @@ test("all six courses, today, filter, empty day and directory", async ({
   await page.goto("/#/timetable?day=2026-12-12");
   await expect(page.getByText("No sessions today")).toBeVisible();
   await page.goto("/#/directory");
-  await expect(page.getByRole('link',{name:/Open WiseNet/})).toHaveAttribute('href','https://wisenet.spjimr.org/login/index.php');
-  await expect(page.getByRole('link',{name:/Open WiseNet/})).toHaveAttribute('target','_blank');
+  await expect(
+    page.getByRole("link", { name: /Open WiseNet/ }),
+  ).toHaveAttribute("href", "https://wisenet.spjimr.org/login/index.php");
+  await expect(
+    page.getByRole("link", { name: /Open WiseNet/ }),
+  ).toHaveAttribute("target", "_blank");
   await page.getByRole("button", { name: "Open demo link" }).first().click();
   await expect(page.getByRole("status")).toContainText(
     "This would link to Student portal",
@@ -127,26 +131,29 @@ test("search, helper source, handoff and disable", async ({ page }) => {
   ).toBeVisible();
   await page.goto("/#/assistant");
   await page
-    .getByLabel("Ask the helper", { exact: true })
+    .getByLabel("Ask Copilot", { exact: true })
     .fill("Where are the Marketing slides?");
   await page.getByRole("button", { name: "Send question" }).click();
   await expect(page.locator(".reply")).toContainText("WiseNet");
+  await expect(page.locator(".reply").getByRole("link", { name: "Open WiseNet (new tab)" })).toHaveAttribute("href", "https://wisenet.spjimr.org/login/index.php");
+  await expect(page.locator(".reply").getByRole("link", { name: "See where things live" })).toHaveAttribute("href", "#/directory");
+  await expect(page.locator(".reply-author")).toHaveText("Copilot");
   await expect(page.locator(".reply .source")).toContainText(
     "Resource Directory",
   );
   await page
-    .getByLabel("Ask the helper", { exact: true })
+    .getByLabel("Ask Copilot", { exact: true })
     .fill("What's my grade in Finance?");
   await page.getByRole("button", { name: "Send question" }).click();
   await expect(page.locator(".handoff")).toContainText(
     "I don't have an approved answer",
   );
   await page.goto("/#/settings");
-  await page.getByRole("checkbox", { name: /^Chat helper/ }).uncheck();
+  await page.getByRole("checkbox", { name: /^Copilot/ }).uncheck();
   await page.goto("/#/");
   await expect(page.locator(".helper-fab")).toHaveCount(0);
   await expect(
-    page.locator(".bottom-nav").getByRole("link", { name: "Helper" }),
+    page.locator(".bottom-nav").getByRole("link", { name: "Copilot" }),
   ).toHaveCount(0);
   await expect(page.locator(".course-card")).toHaveCount(6);
 });
@@ -212,13 +219,15 @@ test("no external runtime network requests or write-back", async ({ page }) => {
     await page.goto("/#" + route);
     await expect(page.locator(".demo-banner")).toBeVisible();
   }
-  await page.goto('/#/query/new');
-  await page.getByLabel('Student statement').fill('Synthetic network verification statement.');
-  await page.getByRole('button',{name:'Preview draft'}).click();
-  await page.getByRole('button',{name:'Submit demo'}).click();
-  await page.goto('/#/leave/new');
-  await page.getByLabel('Reason').fill('Synthetic local leave draft.');
-  await page.getByRole('button',{name:'Save demo leave draft'}).click();
+  await page.goto("/#/query/new");
+  await page
+    .getByLabel("Student statement")
+    .fill("Synthetic network verification statement.");
+  await page.getByRole("button", { name: "Preview draft" }).click();
+  await page.getByRole("button", { name: "Submit demo" }).click();
+  await page.goto("/#/leave/new");
+  await page.getByLabel("Reason").fill("Synthetic local leave draft.");
+  await page.getByRole("button", { name: "Save demo leave draft" }).click();
   expect(external).toEqual([]);
   expect(writes).toEqual([]);
 });
@@ -226,7 +235,10 @@ test("mobile widths, dark mode and 200 percent text stay within viewport", async
   page,
 }) => {
   for (const width of [360, 390, 412]) {
-    await page.setViewportSize({ width, height: width===360?800:width===412?915:844 });
+    await page.setViewportSize({
+      width,
+      height: width === 360 ? 800 : width === 412 ? 915 : 844,
+    });
     for (const route of [
       "/",
       "/attendance",
